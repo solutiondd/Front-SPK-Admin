@@ -1,5 +1,5 @@
 <template>
-    <div class="w-full space-y-6 max-[944px]:pt-14">
+    <div class="w-full space-y-6 max-[944px]:pt-16">
         <div class="flex flex-col md:flex-row md:justify-between md:items-center text-white gap-2">
             <h2 class="text-lg md:text-3xl font-bold">ตารางทำกิจกรรม</h2>
             <div class="flex flex-row gap-2 items-stretch md:items-center justify-end md:justify-center">
@@ -15,9 +15,9 @@
             <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
                 <div class="form-control">
                     <label class="label py-1">
-                        <span class="label-text text-sm font-medium">ค้นหาชื่อ/รหัส</span>
+                        <span class="label-text text-sm font-medium">ค้นหารหัส</span>
                     </label>
-                    <input v-model="filters.search" type="text" placeholder="กรอกชื่อหรือรหัส"
+                    <input v-model="filters.search" type="text" placeholder="กรอกรหัส"
                         class="input input-sm input-bordered w-full" />
                 </div>
 
@@ -65,7 +65,7 @@
                     </select>
                 </div>
 
-                <div v-if="residentRole !== 'teacher'" class="form-control">
+                <!-- <div v-if="residentRole !== 'teacher'" class="form-control">
                     <label class="label py-1">
                         <span class="label-text text-sm font-medium">ประเภท</span>
                     </label>
@@ -74,7 +74,7 @@
                         <option value="student">นักเรียน</option>
                         <option value="teacher">ครู</option>
                     </select>
-                </div>
+                </div> -->
 
                 <div v-if="residentRole === 'teacher'"
                     class="form-control flex justify-end items-center md:items-end md:col-start-2 xl:col-start-4 xl:col-span-1">
